@@ -1,0 +1,4 @@
+# Statistiques de langage GitHub :
+# les modèles .html d'un thème block sont du balisage de blocs WordPress, rendu par PHP.
+templates/*.html linguist-detectable=false
+parts/*.html linguist-detectable=false
